@@ -1,0 +1,199 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+  background: #0b0f14;
+  color: #e6edf3;
+}
+
+.app {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 20px;
+  border-bottom: 1px solid #1f2937;
+  background: #0e141b;
+}
+
+.title {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.meta {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 13px;
+  color: #9aa4b2;
+}
+
+button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+button:hover {
+  background: #1d4ed8;
+}
+
+.content {
+  flex: 1;
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 16px;
+  padding: 20px;
+  overflow: hidden;
+}
+
+.chat {
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding-right: 8px;
+}
+
+.bubble {
+  max-width: 75%;
+  white-space: pre-wrap;
+  line-height: 1.4;
+  padding: 12px 14px;
+  border-radius: 14px;
+  border: 1px solid #1f2937;
+}
+
+.bubble.user {
+  align-self: flex-end;
+  background: #17212b;
+}
+
+.bubble.ai {
+  align-self: flex-start;
+  background: #111827;
+}
+
+.bubble.tool {
+  align-self: flex-start;
+  background: #0b1220;
+  border-color: #334155;
+  color: #cbd5f5;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+  font-size: 12px;
+}
+
+.composer {
+  border-top: 1px solid #1f2937;
+  padding: 16px 20px;
+  background: #0e141b;
+}
+
+.logpanel {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid #1f2937;
+  border-radius: 12px;
+  background: #0b0f14;
+  overflow: hidden;
+}
+
+.logheader {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 12px 14px;
+  border-bottom: 1px solid #1f2937;
+  background: #0e141b;
+}
+
+.logtitle {
+  font-weight: 600;
+}
+
+.logmeta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  font-size: 12px;
+  color: #9aa4b2;
+}
+
+.logbody {
+  flex: 1;
+  margin: 0;
+  padding: 12px 14px;
+  overflow-y: auto;
+  white-space: pre-wrap;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+  font-size: 12px;
+}
+
+.message {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.toolcard {
+  border: 1px solid #1f2937;
+  border-radius: 10px;
+  padding: 10px 12px;
+  background: #0e141b;
+}
+
+.tooltitle {
+  font-size: 12px;
+  color: #9aa4b2;
+  margin-bottom: 6px;
+}
+
+.toolcmd {
+  margin: 0 0 8px 0;
+  padding: 8px;
+  background: #0b0f14;
+  border: 1px solid #1f2937;
+  border-radius: 8px;
+  white-space: pre-wrap;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+  font-size: 12px;
+}
+
+.toolrun {
+  background: #16a34a;
+}
+
+.toolrun:hover {
+  background: #15803d;
+}
+
+textarea {
+  width: 100%;
+  background: #0b0f14;
+  color: #e6edf3;
+  border: 1px solid #1f2937;
+  border-radius: 10px;
+  padding: 12px;
+  resize: vertical;
+  font-size: 14px;
+}
+
+.actions {
+  margin-top: 10px;
+  display: flex;
+  justify-content: flex-end;
+}

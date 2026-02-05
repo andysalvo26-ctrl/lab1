@@ -1,0 +1,15 @@
+{
+  "active_project": "Axis",
+  "current_intent": "Runtime v2 active; paired logging",
+  "constraints": [],
+  "open_loops": [
+    "Axis: first deliverable not defined"
+  ],
+  "next_actions": [],
+  "last_updated_ts": "2026-02-05T01:02:07.195418-05:00",
+  "log_mode": "paired",
+  "ledger_version": 2,
+  "expected_next_role": "user",
+  "turn_seq": 28,
+  "last_turn_id": "20260205T035348Z:0028"
+}

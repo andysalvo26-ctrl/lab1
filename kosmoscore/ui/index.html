@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Kosmos Core</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="topbar">
+        <div class="title">Kosmos Core</div>
+        <div class="meta">
+          <button id="undo">Undo Last</button>
+        </div>
+      </header>
+      <main id="feed" class="feed"></main>
+      <footer class="composer">
+        <div class="logpath" id="logpath"></div>
+        <textarea id="input" placeholder="Type here..." rows="3"></textarea>
+        <div class="actions">
+          <button id="send">Send</button>
+        </div>
+      </footer>
+    </div>
+    <script src="/app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,136 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+  background: #0b0f14;
+  color: #e6edf3;
+}
+
+.app {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 18px;
+  border-bottom: 1px solid #1f2937;
+  background: #0e141b;
+}
+
+.title {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+button:hover {
+  background: #1d4ed8;
+}
+
+.feed {
+  flex: 1;
+  overflow-y: auto;
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.bubble {
+  max-width: 80%;
+  white-space: pre-wrap;
+  line-height: 1.4;
+  padding: 10px 12px;
+  border-radius: 12px;
+  border: 1px solid #1f2937;
+}
+
+.bubble.user {
+  align-self: flex-end;
+  background: #17212b;
+}
+
+.bubble.ai {
+  align-self: flex-start;
+  background: #111827;
+}
+
+.bubble.tool {
+  align-self: flex-start;
+  background: #0b1220;
+  border-color: #334155;
+  color: #cbd5f5;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+  font-size: 12px;
+}
+
+.composer {
+  border-top: 1px solid #1f2937;
+  padding: 12px 16px;
+  background: #0e141b;
+}
+
+.logpath {
+  font-size: 12px;
+  color: #9aa4b2;
+  margin-bottom: 6px;
+}
+
+textarea {
+  width: 100%;
+  background: #0b0f14;
+  color: #e6edf3;
+  border: 1px solid #1f2937;
+  border-radius: 10px;
+  padding: 10px;
+  resize: vertical;
+  font-size: 14px;
+}
+
+.actions {
+  margin-top: 8px;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.toolcard {
+  border: 1px solid #1f2937;
+  border-radius: 10px;
+  padding: 10px 12px;
+  background: #0e141b;
+}
+
+.toolcmd {
+  margin: 0 0 8px 0;
+  padding: 8px;
+  background: #0b0f14;
+  border: 1px solid #1f2937;
+  border-radius: 8px;
+  white-space: pre-wrap;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+  font-size: 12px;
+}
+
+.toolrun {
+  background: #16a34a;
+}
+
+.toolrun:hover {
+  background: #15803d;
+}

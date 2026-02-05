@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Kosmos 1.2 Surface</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="topbar">
+        <div class="title">Kosmos 1.2</div>
+        <div class="meta">
+          <span id="thread">Thread: —</span>
+          <button id="newThread">New Thread</button>
+        </div>
+      </header>
+      <div class="content">
+        <main id="chat" class="chat"></main>
+        <aside class="logpanel">
+          <div class="logheader">
+            <div class="logtitle">Verbatim Log</div>
+            <div class="logmeta">
+              <span id="logPath">—</span>
+              <button id="copyPath">Copy Path</button>
+            </div>
+          </div>
+          <pre id="log" class="logbody"></pre>
+        </aside>
+      </div>
+      <footer class="composer">
+        <textarea id="input" placeholder="Type here..." rows="3"></textarea>
+        <div class="actions">
+          <button id="send">Send</button>
+        </div>
+      </footer>
+    </div>
+    <script src="/app.js"></script>
+  </body>
+</html>
