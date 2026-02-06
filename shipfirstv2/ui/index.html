@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ASALVO Creative — Company Brain Brief</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="topbar">
+        <div class="brand">
+          <img src="/assets/logo.svg" class="logo" alt="ASALVO Creative" />
+          <div>
+            <div class="brand-title">ASALVO Creative</div>
+            <div class="brand-sub">Company Brain Brief v2.5</div>
+          </div>
+        </div>
+        <div class="tag">v2.5</div>
+      </header>
+
+      <main class="main">
+        <div class="card">
+          <label>Website URL</label>
+          <input id="url" type="text" placeholder="https://yourcompany.com (or yourcompany.com)" />
+
+          <div class="grid">
+            <div>
+              <label>Stage</label>
+              <select id="stage">
+                <option value="">Select</option>
+                <option>Pre‑seed</option>
+                <option>Seed</option>
+                <option>Series A</option>
+                <option>Series B+</option>
+              </select>
+            </div>
+            <div>
+              <label>Optional notes</label>
+              <textarea id="notes" rows="3" placeholder="What are you building?"></textarea>
+            </div>
+          </div>
+
+          <div class="grid">
+            <div>
+              <label>Extra sources (optional)</label>
+              <textarea id="extraSources" rows="2" placeholder="Paste LinkedIn, Crunchbase, press links (one per line)"></textarea>
+              <label class="checkbox">
+                <input id="includeExternal" type="checkbox" checked />
+                Include external sources (beta)
+              </label>
+            </div>
+            <div>
+              <label>Model</label>
+              <select id="model">
+                <option value="gpt-4o">gpt-4o</option>
+                <option value="gpt-4o-mini">gpt-4o-mini (fast)</option>
+                <option value="gpt-4.1">gpt-4.1</option>
+              </select>
+              <label>Primary lens</label>
+              <select id="mode">
+                <option value="fundraise">Company Brain Brief (Investor-ready)</option>
+                <option value="founder">Company Brain Brief (Strategy)</option>
+                <option value="growth">Company Brain Brief (Growth Plan)</option>
+              </select>
+              <label class="checkbox">
+                <input id="enhance" type="checkbox" checked />
+                Enhance with LLM
+              </label>
+            </div>
+          </div>
+
+          <button id="generate">Generate 3 PDFs</button>
+          <div id="status" class="status"></div>
+        </div>
+
+        <div class="card">
+          <h2>Executive Summary (preview)</h2>
+          <ul id="snapshot"></ul>
+          <div id="downloads" class="downloads"></div>
+        </div>
+      </main>
+    </div>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
